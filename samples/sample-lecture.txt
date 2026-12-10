@@ -1,0 +1,10 @@
+SmartSum Sample Lecture Notes — Distributed Systems (2025)
+
+Modern web applications frequently rely on distributed architectures to maintain reliability and low latency under growing user traffic. In a 2025 benchmark conducted across 12 cloud regions with 480,000 simulated concurrent users, systems using stateless API servers paired with regional caching reduced median response times from 420ms to 115ms (a 72.6% improvement).
+
+Three core principles guide maintainable service design:
+1. Separation of Concerns: Isolating validation, business logic, and third-party API providers prevents vendor lock-in and simplifies automated testing.
+2. Graceful Degradation: Clear error codes, request size limits, and rate limiting protect backend resources from sudden traffic spikes or malformed payloads.
+3. Privacy by Default: Processing uploaded user documents strictly in memory without writing temporary files to disk eliminates residual data exposure.
+
+For academic and production teams alike, prioritizing clarity, strict type validation, and reproducible local setups delivers more long-term value than adding complex infrastructure prematurely.

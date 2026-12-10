@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+
+# Environment variables
+.env
+.env.local
+server/.env
+client/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Source archive exports
+smartsum-source.zip
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
